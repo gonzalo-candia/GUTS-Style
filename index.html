@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="GUTS. Elegancia clásica, estilo contemporáneo. Descubrí nuestra primera colección otoño invierno 2026.">
+
+  <title>GUTS — L'eleganza non passa mai</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- NAVEGACIÓN -->
+
+  <header class="header" id="header">
+
+    <a href="#inicio" class="brand" aria-label="GUTS - Inicio">
+  <img src="imagenes/logo-guts.jpeg" alt="GUTS">
+</a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#coleccion">Colección</a>
+      <a href="#novedades">Novedades</a>
+      <a href="#nosotros">Nosotros</a>
+    </nav>
+
+    <button class="cart-button" id="open-cart" aria-label="Abrir carrito">
+      <span>MI BOLSA</span>
+      <span class="cart-icon">♧</span>
+      <span class="cart-count" id="cart-count">0</span>
+    </button>
+
+  </header>
+
+
+  <main>
+
+    <!-- PORTADA -->
+
+    <section class="hero" id="inicio">
+
+      <img
+        src="imagenes/hero-tony.jpg"
+        alt="Inspiración de estilo clásico italiano"
+        class="hero-image"
+      >
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+
+        <span class="eyebrow">GUTS · COLLEZIONE 01 · 2026</span>
+
+        <h1>
+          L'ELEGANZA<br>
+          <em>NON PASSA MAI.</em>
+        </h1>
+
+        <p>
+          Elegancia sin esfuerzo.<br>
+          Estilo que permanece.
+        </p>
+
+        <a href="#coleccion" class="button button-light">
+          DESCUBRIR GUTS <span>↗</span>
+        </a>
+
+      </div>
+
+      <div class="hero-bottom">
+        <span>BUENOS AIRES · ITALIAN INSPIRATION</span>
+        <span>AUTUMN / WINTER 2026</span>
+      </div>
+
+    </section>
+
+
+    <!-- FRASE DE MARCA -->
+
+    <section class="brand-statement">
+
+      <span>IL VERO STILE NON HA TEMPO</span>
+
+      <p>
+        No se trata de seguir la moda.<br>
+        Se trata de <em>tener estilo.</em>
+      </p>
+
+    </section>
+
+
+    <!-- COLECCIONES -->
+
+    <section class="collections section-padding" id="coleccion">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="eyebrow dark-eyebrow">COLLEZIONE 01 · AUTUNNO / INVERNO</span>
+          <h2>Nuestras <em>líneas.</em></h2>
+        </div>
+
+        <p>
+          Tres formas de vestir.<br>
+          Una misma esencia.
+        </p>
+
+      </div>
+
+
+      <div class="collection-grid">
+
+        <a href="#novedades" class="collection-card tailoring-card">
+
+          <img src="imagenes/tailoring.jpeg" alt="Colección de sastrería">
+
+          <div class="collection-info">
+            <span>01 · L'ELEGANZA</span>
+            <h3>THE<br>TAILORING</h3>
+            <p>Trajes · Camisas · Sastrería</p>
+            <span class="collection-link">DESCUBRIR ↗</span>
+          </div>
+
+        </a>
+
+
+        <a href="#novedades" class="collection-card everyday-card">
+
+          <img src="imagenes/everyday.jpeg" alt="Colección de prendas cotidianas">
+
+          <div class="collection-info">
+            <span>02 · IL RAFFINATO</span>
+            <h3>THE<br>EVERYDAY</h3>
+            <p>Polos · Sweaters · Camisas</p>
+            <span class="collection-link">DESCUBRIR ↗</span>
+          </div>
+
+        </a>
+
+
+        <a href="#novedades" class="collection-card sport-card">
+
+          <img src="imagenes/sport-club.jpeg" alt="Colección deportiva retro">
+
+          <div class="collection-info">
+            <span>03 · LO SPORTIVO</span>
+            <h3>THE<br>SPORT CLUB</h3>
+            <p>Conjuntos · Camperas · Casual</p>
+            <span class="collection-link">DESCUBRIR ↗</span>
+          </div>
+
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- NOVEDADES -->
+
+    <section class="products-section section-padding" id="novedades">
+
+      <div class="section-heading light-heading">
+
+        <div>
+          <span class="eyebrow">SELEZIONE GUTS</span>
+          <h2>Las piezas <em>elegidas.</em></h2>
+        </div>
+
+        <span class="season-label">AUTUMN / WINTER 2026</span>
+
+      </div>
+
+
+      <div class="product-grid" id="product-grid">
+
+        <!-- PRODUCTO 1 -->
+
+        <article class="product-card" data-category="tailoring">
+
+          <div class="product-image">
+            <img src="imagenes/trajes.jpg" alt="Traje clásico GUTS">
+
+            <span class="product-tag">THE TAILORING</span>
+          </div>
+
+          <div class="product-info">
+            <div>
+              <span class="product-category">SARTORIAL COLLECTION</span>
+              <h3>THE CLASSIC SUIT</h3>
+            </div>
+
+            <strong>$289.000</strong>
+          </div>
+
+          <button class="add-button" data-id="1">
+            AGREGAR A MI BOLSA +
+          </button>
+
+        </article>
+
+
+        <!-- PRODUCTO 2 -->
+
+        <article class="product-card" data-category="everyday">
+
+          <div class="product-image">
+            <img src="imagenes/silvio.jpg" alt="Camisa estampada GUTS">
+
+            <span class="product-tag">THE EVERYDAY</span>
+          </div>
+
+          <div class="product-info">
+            <div>
+              <span class="product-category">IL RAFFINATO</span>
+              <h3>THE MEDITERRANEAN SHIRT</h3>
+            </div>
+
+            <strong>$79.000</strong>
+          </div>
+
+          <button class="add-button" data-id="2">
+            AGREGAR A MI BOLSA +
+          </button>
+
+        </article>
+
+
+        <!-- PRODUCTO 3 -->
+
+        <article class="product-card" data-category="everyday">
+
+          <div class="product-image">
+            <img src="imagenes/polos.png" alt="Polo tejido GUTS">
+
+            <span class="product-tag">THE EVERYDAY</span>
+          </div>
+
+          <div class="product-info">
+            <div>
+              <span class="product-category">THE POLO CLUB</span>
+              <h3>THE KNIT POLO</h3>
+            </div>
+
+            <strong>$65.000</strong>
+          </div>
+
+          <button class="add-button" data-id="3">
+            AGREGAR A MI BOLSA +
+          </button>
+
+        </article>
+
+
+        <!-- PRODUCTO 4 -->
+
+        <article class="product-card" data-category="tailoring">
+
+          <div class="product-image">
+            <img src="imagenes/sueter.jpg" alt="Sweater clásico GUTS">
+
+            <span class="product-tag">THE TAILORING</span>
+          </div>
+
+          <div class="product-info">
+            <div>
+              <span class="product-category">WINTER ESSENTIALS</span>
+              <h3>THE WOOL SWEATER</h3>
+            </div>
+
+            <strong>$89.000</strong>
+          </div>
+
+          <button class="add-button" data-id="4">
+            AGREGAR A MI BOLSA +
+          </button>
+
+        </article>
+
+
+        <!-- PRODUCTO 5 -->
+
+        <article class="product-card" data-category="sport">
+
+          <div class="product-image">
+            <img src="imagenes/cuero.jpg" alt="Campera de cuero GUTS">
+
+            <span class="product-tag">THE SPORT CLUB</span>
+          </div>
+
+          <div class="product-info">
+            <div>
+              <span class="product-category">THE LEATHER CLUB</span>
+              <h3>THE CLASSIC LEATHER</h3>
+            </div>
+
+            <strong>$229.000</strong>
+          </div>
+
+          <button class="add-button" data-id="5">
+            AGREGAR A MI BOLSA +
+          </button>
+
+        </article>
+
+
+        <!-- PRODUCTO 6 -->
+
+        <article class="product-card" data-category="sport">
+
+          <div class="product-image">
+            <img src="imagenes/sport-club.jpg" alt="Conjunto deportivo retro GUTS">
+
+            <span class="product-tag">THE SPORT CLUB</span>
+          </div>
+
+          <div class="product-info">
+            <div>
+              <span class="product-category">RETRO SPORTSWEAR</span>
+              <h3>THE VINTAGE TRACKSUIT</h3>
+            </div>
+
+            <strong>$119.000</strong>
+          </div>
+
+          <button class="add-button" data-id="6">
+            AGREGAR A MI BOLSA +
+          </button>
+
+        </article>
+
+      </div>
+
+      <p class="catalog-note">
+        Precios ilustrativos de la colección de presentación.
+      </p>
+
+    </section>
+
+
+    <!-- FILOSOFÍA -->
+
+    <section class="philosophy section-padding" id="nosotros">
+
+      <div class="philosophy-image">
+        <img src="imagenes/tony.jpg" alt="Inspiración de la estética GUTS">
+        <span>GUTS · EST. 2026</span>
+      </div>
+
+      <div class="philosophy-content">
+
+        <span class="eyebrow dark-eyebrow">LA NOSTRA FILOSOFIA</span>
+
+        <h2>
+          El verdadero estilo<br>
+          no necesita <em>explicaciones.</em>
+        </h2>
+
+        <p>
+          GUTS nace de una idea simple: la elegancia nunca pasa de moda.
+        </p>
+
+        <p>
+          Inspirados en la estética italiana de los años noventa,
+          recuperamos prendas clásicas, siluetas relajadas y
+          combinaciones que transmiten personalidad.
+        </p>
+
+        <p>
+          No buscamos vestir a alguien diferente.
+          Buscamos que cada persona encuentre su propia forma de vestir.
+        </p>
+
+        <span class="philosophy-signature">
+          L'ELEGANZA NON PASSA MAI.
+        </span>
+
+      </div>
+
+    </section>
+
+
+    <!-- CIERRE EDITORIAL -->
+
+    <section class="closing-section">
+
+      <span>GUTS · COLLEZIONE 01</span>
+
+      <h2>
+        LO STILE<br>
+        <em>È ETERNO.</em>
+      </h2>
+
+      <a href="#coleccion" class="button button-outline">
+        EXPLORAR COLECCIÓN ↗
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <div class="footer-top">
+
+      <div class="footer-brand">
+  <img src="imagenes/logo-guts.jpeg" alt="GUTS">
+  <p>L'ELEGANZA NON PASSA MAI.</p>
+</div>
+
+      <div class="footer-column">
+        <h3>EXPLORAR</h3>
+        <a href="#inicio">Inicio</a>
+        <a href="#coleccion">Colección</a>
+        <a href="#novedades">Novedades</a>
+        <a href="#nosotros">Nosotros</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>INFORMACIÓN</h3>
+        <a href="#nosotros">Nuestra historia</a>
+        <a href="#novedades">Productos</a>
+        <a href="mailto:contacto@guts.com.ar">Contacto</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>SEGUINOS</h3>
+        <a href="#">Instagram ↗</a>
+        <a href="#">Pinterest ↗</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 GUTS. TODOS LOS DERECHOS RESERVADOS.</span>
+      <span>BUENOS AIRES · ARGENTINA</span>
+    </div>
+
+  </footer>
+
+
+  <!-- CARRITO -->
+
+  <div class="cart-overlay" id="cart-overlay"></div>
+
+  <aside class="cart-panel" id="cart-panel">
+
+    <div class="cart-header">
+      <div>
+        <span>GUTS · YOUR SELECTION</span>
+        <h2>Mi bolsa</h2>
+      </div>
+
+      <button id="close-cart" aria-label="Cerrar carrito">✕</button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+      <p class="empty-cart">Todavía no agregaste productos.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>SUBTOTAL</span>
+        <strong id="cart-total">$0</strong>
+      </div>
+
+      <button class="checkout-button" id="checkout-button">
+        FINALIZAR COMPRA ↗
+      </button>
+
+      <p>Una selección con estilo. GUTS.</p>
+    </div>
+
+  </aside>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
